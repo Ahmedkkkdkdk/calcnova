@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://snowy-fire-271e.gemy74563.workers.dev/sitemap.xml
