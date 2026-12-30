@@ -1,5 +1,0 @@
-
-User-agent: *
-Allow: /
-
-Sitemap: https://snowy-fire-271e.calcnova-tools.workers.dev/sitemap.xml
